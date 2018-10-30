@@ -11,7 +11,7 @@ Arduino、串口通信、I/O
 
 3.	示意图
 Arduino在该厨房机器人项目中的工作示意图如下所示，
-![](iFood/image/Arduino.PNG       )
+![](iFood/image/Arduino.PNG)
 上图可见，Arduino在配合Ramps 1.4的情况下需要一个12V的电源进行供电，普通的USB供电已无法满足需求。而后，Arduino与树莓派I/O口成功连接下，接收树莓派发送的信息。接收串口消息后，Arduino将其解析为控制代码以控制步进电机。最后，Arduino向树莓派返回进程信息。示意图为Arduino在该项目中的作用模块。
 
 4.	原理
