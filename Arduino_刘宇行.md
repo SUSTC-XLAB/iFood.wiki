@@ -6,7 +6,7 @@
 
 2.	示意图
 Arduino在该厨房机器人项目中的工作示意图如下所示，
-
+![](https://github.com/SUSTC-XLAB/iFood/blob/master/image/Arduino.PNG)
 3.	原理
 （1）	树莓派将每一道菜式的流程以如下形式发送给Arduino：x轴电机的移动距离， y轴电机的移动距离，z轴电机的移动距离；
 （2）	Arduino接收到树莓派发送的信息，配合3D打印机的Marlin固件，对步进电机发送对应的指令，每执行完一个过程，反馈给树莓派指令执行成功的信息；
